@@ -24,16 +24,6 @@ Total: **10,135** lines of code across **36** files in the top 5 languages.
 | Dockerfile | 18 | 0 | 0 | 1 |
 | Yaml | 17 | 0 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **2.1 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 7/24 approved changesets -- score normalized to 2
-- **Token-Permissions** (-1/10) — No tokens found
-
 ## Source
 
 - **Upstream**: <https://github.com/pkolaczk/fclones>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,021 · **Forks**: 128 · **Open issues**: 199 · **Contributors**: 16
+- **Stars**: 3,024 · **Forks**: 128 · **Open issues**: 199 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 3 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 7 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 4 | 0 | 14 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 13 | 0 | 23 | 0 |
-| last720d | 2024-12-10 | 1 | 2 | 17 | 2 | 55 | 11 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 3 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 7 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 4 | 0 | 14 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 13 | 0 | 23 | 0 |
+| last720d | 2024-12-11 | 1 | 2 | 17 | 2 | 55 | 11 |
 
 ## Release assets
 
@@ -84,4 +74,4 @@ Install metadata for fclones lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:37:35Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:31:28Z._
