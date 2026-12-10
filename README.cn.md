@@ -24,6 +24,16 @@ x install fclones
 | Dockerfile | 18 | 0 | 0 | 1 |
 | Yaml | 17 | 0 | 0 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **2.1 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/pkolaczk/fclones>
@@ -37,22 +47,22 @@ x install fclones
 
 ## 流行度
 
-- **Star**: 3,032 · **Fork**: 132 · **开放 issue**: 199 · **贡献者**: 16
+- **Star**: 3,034 · **Fork**: 132 · **开放 issue**: 199 · **贡献者**: 16
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 118 · **开放 PR**: 19 · **已关闭 issue**: 107 · **开放 issue**: 92 · **提交数**: 451
+- **发布数**: 57 · **已合并 PR**: 118 · **开放 PR**: 21 · **已关闭 issue**: 107 · **开放 issue**: 92 · **提交数**: 451
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 2 | 0 | 7 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 5 | 0 | 14 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 14 | 0 | 22 | 0 |
-| last720d | 2024-12-19 | 1 | 2 | 18 | 2 | 55 | 11 |
+| 30d | 2026-11-10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 3 | 0 | 3 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 4 | 0 | 7 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 7 | 0 | 14 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 16 | 0 | 22 | 0 |
+| last720d | 2024-12-20 | 1 | 2 | 20 | 2 | 55 | 11 |
 
 ## Release 资产
 
@@ -74,4 +84,4 @@ fclones 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:28:42Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T15:58:33Z._

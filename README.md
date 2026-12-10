@@ -24,6 +24,16 @@ Total: **10,135** lines of code across **36** files in the top 5 languages.
 | Dockerfile | 18 | 0 | 0 | 1 |
 | Yaml | 17 | 0 | 0 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.1 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## Source
 
 - **Upstream**: <https://github.com/pkolaczk/fclones>
@@ -37,22 +47,22 @@ Total: **10,135** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,032 · **Forks**: 132 · **Open issues**: 199 · **Contributors**: 16
+- **Stars**: 3,034 · **Forks**: 132 · **Open issues**: 199 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 118 · **Open PRs**: 19 · **Closed issues**: 107 · **Open issues**: 92 · **Commits**: 451
+- **Releases**: 57 · **Merged PRs**: 118 · **Open PRs**: 21 · **Closed issues**: 107 · **Open issues**: 92 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 2 | 0 | 7 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 5 | 0 | 14 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 14 | 0 | 22 | 0 |
-| last720d | 2024-12-19 | 1 | 2 | 18 | 2 | 55 | 11 |
+| 30d | 2026-11-10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 3 | 0 | 3 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 4 | 0 | 7 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 7 | 0 | 14 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 16 | 0 | 22 | 0 |
+| last720d | 2024-12-20 | 1 | 2 | 20 | 2 | 55 | 11 |
 
 ## Release assets
 
@@ -74,4 +84,4 @@ Install metadata for fclones lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:28:42Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:58:32Z._
