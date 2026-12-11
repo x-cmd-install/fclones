@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,034 · **Forks**: 132 · **Open issues**: 199 · **Contributors**: 16
+- **Stars**: 3,036 · **Forks**: 132 · **Open issues**: 199 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 4 | 0 | 7 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 7 | 0 | 14 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 16 | 0 | 22 | 0 |
-| last720d | 2024-12-20 | 1 | 2 | 20 | 2 | 55 | 11 |
+| 30d | 2026-11-11 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 3 | 0 | 3 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 4 | 0 | 7 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 7 | 0 | 14 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 16 | 0 | 22 | 0 |
+| last720d | 2024-12-21 | 1 | 2 | 20 | 2 | 55 | 11 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for fclones lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:58:32Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:13:05Z._
